@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHOPNEX — Multi-Brand E-Commerce Marketplace</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="SHOPNEX Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M5 9L12 4L19 9V19C19 19.5523 18.5523 20 18 20H6C5.44772 20 5 19.5523 5 19V9Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M9 13H15M9 16H13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">SHOP<span>NEX</span></span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#brands" class="nav-link">Brands</a>
+        <a href="#deals" class="nav-link">Deals</a>
+      </nav>
+
+      <form class="search-form" id="searchForm" role="search">
+        <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+          <path d="M20 20L16.2 16.2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search products, brands..."
+          aria-label="Search products and brands"
+        >
+        <button type="submit" class="search-submit" aria-label="Search">Search</button>
+      </form>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-ghost" id="loginBtn">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="2"/>
+            <path d="M5 20C5.8 16.5 8.6 14 12 14C15.4 14 18.2 16.5 19 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span>Login</span>
+        </button>
+
+        <button type="button" class="btn btn-outline cart-btn" id="cartBtn" aria-label="Cart with 0 items">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3 5H5L7.4 15.2C7.55 15.85 8.13 16.3 8.8 16.3H17.6C18.25 16.3 18.82 15.86 18.99 15.23L20.8 8.5H6.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="9.5" cy="19.5" r="1.25" fill="currentColor"/>
+            <circle cx="17" cy="19.5" r="1.25" fill="currentColor"/>
+          </svg>
+          <span>Cart</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mainNav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Multi-Brand Marketplace Preview</p>
+          <h1 class="hero-title">Discover Everything You Love.</h1>
+          <p class="hero-description">
+            Explore curated fashion, tech, home essentials, and lifestyle collections from trusted global and independent brands — all in one seamless shopping destination.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary btn-lg" id="shopNowBtn">
+              <span>Shop Now</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M13 6L19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <span class="hero-note">Free shipping on orders over $50</span>
+          </div>
+
+          <div class="hero-highlights" aria-label="Marketplace highlights">
+            <div class="highlight-item">
+              <strong>500+</strong>
+              <span>Verified Brands</span>
+            </div>
+            <div class="highlight-item">
+              <strong>24/7</strong>
+              <span>Order Support</span>
+            </div>
+            <div class="highlight-item">
+              <strong>30-Day</strong>
+              <span>Easy Returns</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="visual-card visual-main">
+            <div class="visual-tag">Curated Edit</div>
+            <div class="visual-orb"></div>
+            <div class="visual-meta">
+              <span class="visual-label">Featured Categories</span>
+              <strong>Apparel · Tech · Living</strong>
+            </div>
+          </div>
+          <div class="visual-row">
+            <div class="visual-card visual-mini" id="categories">
+              <span class="mini-dot dot-blue"></span>
+              <strong>Categories</strong>
+              <p>Browse by department</p>
+            </div>
+            <div class="visual-card visual-mini" id="brands">
+              <span class="mini-dot dot-dark"></span>
+              <strong>Brands</strong>
+              <p>Top authentic labels</p>
+            </div>
+          </div>
+          <div class="visual-card visual-banner" id="deals">
+            <span class="banner-pill">Limited Offers</span>
+            <p>Daily deals launching soon on SHOPNEX.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear">2026</span> SHOPNEX. Frontend preview built with HTML, CSS &amp; Vanilla JavaScript.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
